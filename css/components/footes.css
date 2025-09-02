@@ -1,0 +1,22 @@
+.footer {
+  background-color: #2c2b2b;
+  height: 200px;
+  flex-direction: column;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.footer p{
+  color: gray;
+  text-align: center;
+}
+
+.logos i{
+  color: #1edd88;
+  font-size: 30px;
+}
+
+.fa-heart{
+  color: red;
+}
